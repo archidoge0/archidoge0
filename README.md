@@ -18,7 +18,7 @@ Supported by **Google Security**, **a16z crypto**, and **Ethereum Foundation** (
 
 | Venue | Paper | Links |
 |---|---|---|
-| **ICSE'27** | **Interpretable Security Analysis of Agent Skills** (*SEMIA*) | [arXiv](https://arxiv.org/abs/2605.00314) |
+| **ICSE'27** | **Interpretable Security Analysis of Agent Skills** (*SEMIA*) | [arXiv](https://arxiv.org/abs/2605.00314) · [code](https://github.com/berabuddies/Semia) |
 | **ICSE'27** | **Automated Safety Analysis for Agentic Workflows** | — |
 | **NDSS'27** | **Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing** (*BEAK*) | [arXiv](https://arxiv.org/abs/2611.29260) · [code](https://github.com/whbjzzwjxq/beak-fuzz) |
 | **ACM CCS'26** | **Thunderbolt: Fast Asynchronous Off-Chain Bitcoin Transfers** | [ePrint](https://eprint.iacr.org/2025/709) · [code](https://github.com/RiemaLabs/thunderbolt/) |
